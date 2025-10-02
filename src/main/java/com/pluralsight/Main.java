@@ -14,15 +14,15 @@ public class Main {
             int roll1 = dice.getRolled();
             dice.roll();
             int roll2 = dice.getRolled();
-            int Sum = roll1 + roll2;
+            int sum = roll1 + roll2;
 
-            if (Sum == 2) {
+            if (sum == 2) {
                 two += 1;
-            } else if (Sum == 4) {
+            } else if (sum == 4) {
                 four += 1;
-            } else if (Sum == 6) {
+            } else if (sum == 6) {
                 six += 1;
-            } else if (Sum == 7) {
+            } else if (sum == 7) {
                 seven += 1;
             }
             System.out.println("Roll " + i + ": " + roll1 + " - " + roll2 + " Sum: " + (roll1 + roll2));
